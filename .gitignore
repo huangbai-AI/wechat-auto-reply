@@ -1,0 +1,32 @@
+# Local secrets & private configuration
+.env
+.env.*
+!.env.example
+config.local.*
+*.plist.local
+
+# Runtime state, databases, locks, PIDs and logs
+data/
+logs/
+*.db
+*.db-wal
+*.db-shm
+*.lock
+*.pid
+*.log
+
+# Local Python dependencies & virtualenvs
+.py314-deps/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# macOS & editor artifacts
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/

@@ -1,0 +1,18 @@
+# 纯后台微信发送与窗口识别（macOS 微信 4.x）
+wechat-mcp-server>=2026.12.22
+
+# macOS Quartz / Accessibility / Vision / Spaces 原生桥接
+pyobjc-core>=13.0
+pyobjc-framework-Cocoa>=13.0
+pyobjc-framework-Quartz>=13.0
+pyobjc-framework-ApplicationServices>=13.0
+pyobjc-framework-Vision>=13.0
+
+# 本地微信 SQLCipher 数据库只读与压缩解包
+sqlcipher3>=0.7.0
+zstandard>=0.23.0
+pycryptodome>=3.20.0
+
+# 微信 SILK v3 本地语音解码（零点击语音转文字）
+pilk>=0.2.4
+Pillow>=11.0.0
